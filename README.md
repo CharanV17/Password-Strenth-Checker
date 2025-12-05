@@ -1,58 +1,59 @@
 # Password Strength Checker
 
-A Python-based tool to evaluate the strength of your passwords. This project provides both a Graphical User Interface (GUI) and a Command Line Interface (CLI) to check your password's score and receive feedback on how to improve it.
+A Python-based tool to evaluate the strength of your passwords. This project provides both a Graphical User Interface (GUI) and a Command-Line Interface (CLI) to check passwords against various criteria, assigning a score and providing actionable feedback to improve security.
 
 ## Features
 
-- **Dual Interface**: Choose between a user-friendly GUI or a quick CLI.
-- **Comprehensive Scoring**: Passwords are scored (0-13) based on:
-  - **Length**: Rewards longer passwords (8+ and 12+ characters).
-  - **Variety**: Checks for lowercase, uppercase, digits, and symbols.
-  - **Common Passwords**: Penalizes common, easily guessable passwords.
-- **Detailed Feedback**: Provides specific suggestions to strengthen your password (e.g., "Add some symbols").
-- **Visual Indicators**: (GUI) Color-coded strength labels (Red/Orange/Blue/Green).
+- **Dual Modes**: Run as a desktop GUI app or a terminal CLI tool.
+- **Accurate Scoring**: Calculates a strength score (up to 13 points) based on length, complexity, and character variety.
+- **Visual Feedback**: The GUI changes color (Red -> Green) to indicate password strength (Very Weak to Strong).
+- **Detailed Suggestions**: Provides specific feedback on how to make the password stronger (e.g., "Add special characters", "Make it longer").
 
 ## Requirements
 
 - Python 3.x
-- Tkinter (usually included with standard Python installations)
+- `tkinter` (Standard Python GUI library, usually included with Python)
 
 ## Installation
 
-1. Clone or download this repository.
-2. Navigate to the project directory:
-   ```bash
-   cd "Password Strength"
-   ```
+1.  Clone this repository or download the source code.
+2.  Navigate to the project directory:
+    ```bash
+    cd "Password Strength"
+    ```
 
 ## Usage
 
-### GUI Application
+### 1. Graphical User Interface (GUI)
 
-To launch the graphical interface:
+Launch the desktop application for a visual experience.
 
 ```bash
 python gui_app.py
 ```
 
-1. Enter your password in the input field.
-2. Click **Check Strength** or press **Enter**.
-3. View the score, strength level, and improvement suggestions.
+- Enter a password in the input field.
+- Click **Check Strength** or press **Enter**.
+- View the score, strength rating, and specific feedback.
 
-### CLI Application
+### 2. Command-Line Interface (CLI)
 
-To run the command-line version:
+Run the tool directly in your terminal.
 
 ```bash
 python password_checker.py
 ```
 
-1. Enter a password when prompted.
-2. The tool will display the score, strength, and feedback.
-3. Type `q` to quit the application.
+- Type a password when prompted.
+- The tool will output the score, strength, and improvements list.
+- Type `q` to quit the application.
 
 ## Project Structure
 
-- `gui_app.py`: Main entry point for the GUI application.
-- `password_checker.py`: Main entry point for the CLI application.
-- `utils/scoring.py`: Contains the logic for calculating scores and generating feedback.
+- `gui_app.py`: The main entry point for the GUI application.
+- `password_checker.py`: The entry point for the CLI version.
+- `utils/`: Folder containing helper logic (e.g., scoring algorithms).
+
+## License
+
+This project is open-source.
